@@ -2,6 +2,8 @@
 
 The following workflow runs CodeFox automatically on every pull request and posts the review results as a comment in the PR.
 
+[Example PR Action](https://github.com/codefox-lab/Demo-PR-Action)
+
 <details>
 <summary>Example workflow</summary>
 <code>
