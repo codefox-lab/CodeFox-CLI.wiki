@@ -1,0 +1,125 @@
+
+**Using CodeFox with GitLab CI/CD**
+
+<details>
+<summary>Example workflow</summary>
+
+Choose one option:
+
+<h3>Remote include</h3>
+Best for quick setup.
+
+<pre><code>variables:
+  CODEFOX_BRANCH: "v1.0.0"
+
+stages:
+  - review
+
+include:
+  - remote: "https://raw.githubusercontent.com/codefox-lab/CodeFox-CLI/refs/tags/v1.0.0/codefox-template.yml"
+</code></pre>
+
+<h3>Local include</h3>
+Best for self-hosted or restricted environments.
+
+<pre><code>variables:
+  CODEFOX_BRANCH: "main"
+
+stages:
+  - review
+
+include:
+  - local: ".gitlab/codefox-template.yml"
+</code></pre>
+
+</details>
+
+---
+### Initial setup
+
+First, in your project repository, run:
+
+codefox init
+
+This command will:
+
+- generate the required configuration files (`.codefox.yml` and `.codefoxignore`)
+- prepare the project for CodeFox analysis
+
+Alternatively, you can manually add these files to your repository.
+
+---
+
+### ⚠️ Important
+
+Do **not** commit the `.codefoxenv` file to your repository.
+
+During initialization, the CLI will automatically and securely create `.codefoxenv` and store all required credentials inside it. This file is intended to remain local and must not be version-controlled.
+
+---
+
+### Configure GitLab access
+
+After adding `.codefox.yml` and `.codefoxignore` to your repository, you need to configure access for CodeFox.
+
+---
+
+### 1. Create a Personal Access Token
+
+Go to:  
+**Settings → Access Tokens**
+
+Click **Add new token**.
+
+![[Снимок экрана 2026-03-21 в 09.08.23.png]]
+
+![[Снимок экрана 2026-03-21 в 09.10.30.png]]
+
+Fill in the following:
+
+- **Name** - any descriptive name (e.g. `codefox`)
+- **Expiration date** - optional
+- **Role** - `Developer` or `Reporter`
+- **Scopes**:
+    - `api`
+    - `read_repository`
+    - `write_repository`
+
+These permissions are required so CodeFox can:
+- read repository data for analysis
+- post comments to merge requests
+
+After creating the token, **copy it** - you will not be able to see it again.
+
+---
+
+### 2. Add CI/CD variables
+
+Go to:  
+**Settings → CI/CD → Variables**
+
+Click **Add variable**.
+![[Снимок экрана 2026-03-21 в 09.16.17.png]]
+
+![[Снимок экрана 2026-03-21 в 09.18.00.png]]
+
+Add the following variables:
+- **`GITLAB_TOKEN`**  
+    Value: your Personal Access Token created earlier
+- **`CODEFOX_API_KEY`**  
+    Value: your CodeFox API key
+
+These variables are used to:
+- authenticate with GitLab
+- connect CodeFox to the AI service
+
+![[Снимок экрана 2026-03-21 в 09.21.38.png]]
+
+---
+
+### Result
+
+After completing these steps, CodeFox will be able to:
+- access your repository
+- analyze merge requests
+- post review results directly into MR comments
