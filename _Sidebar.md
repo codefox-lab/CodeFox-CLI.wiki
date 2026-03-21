@@ -4,4 +4,4 @@
 - ⚙️ [Configurations](Configurations)
 - 💻 [CLI Commands](CLI-commands)
 - 🚀 [GitHub Action](GitHub-Action)
-- 🦊 [GitHub CI/CD](GitHub-CI-CD)
+- 🦊 [GitLab CI/CD](GitLab-CI-CD)
