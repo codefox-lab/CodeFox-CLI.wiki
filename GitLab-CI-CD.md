@@ -16,7 +16,7 @@ stages:
   - review
 
 include:
-  - remote: "https://raw.githubusercontent.com/codefox-lab/CodeFox-CLI/refs/tags/v1.0.0/codefox-template.yml"
+  - remote: "https://raw.githubusercontent.com/codefox-lab/CodeFox-CLI/refs/tags/v0.4.5/codefox-template.yml"
 </code></pre>
 
 <h3>Local include</h3>
