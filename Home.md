@@ -7,3 +7,4 @@ Use the sections below to navigate through the available guides.
 - ⚙️ [Configurations](Configurations)
 - 💻 [CLI Commands](CLI-commands)
 - 🚀 [GitHub Action](GitHub-Action)
+- 🦊 [GitLab CI/CD](GitLab-CI-CD)
