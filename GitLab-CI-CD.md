@@ -71,9 +71,9 @@ Go to:
 
 Click **Add new token**.
 
-![[_media/Снимок экрана 2026-03-21 в 09.08.23.png]]
+![alt](https://github.com/codefox-lab/CodeFox-CLI/blob/main/assets/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-03-21%20%D0%B2%2009.08.23.png?raw=true)
 
-![[_media/Снимок экрана 2026-03-21 в 09.10.30.png]]
+![alt](https://github.com/codefox-lab/CodeFox-CLI/blob/main/assets/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-03-21%20%D0%B2%2009.10.30.png?raw=true)
 
 Fill in the following:
 
@@ -99,9 +99,10 @@ Go to:
 **Settings → CI/CD → Variables**
 
 Click **Add variable**.
-![[_media/Снимок экрана 2026-03-21 в 09.16.17.png]]
 
-![[_media/Снимок экрана 2026-03-21 в 09.18.00.png]]
+![alt](https://github.com/codefox-lab/CodeFox-CLI/blob/main/assets/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-03-21%20%D0%B2%2009.16.17.png?raw=true)
+
+![alt](https://github.com/codefox-lab/CodeFox-CLI/blob/main/assets/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-03-21%20%D0%B2%2009.18.00.png?raw=true)
 
 Add the following variables:
 - **`GITLAB_TOKEN`**  
@@ -113,7 +114,7 @@ These variables are used to:
 - authenticate with GitLab
 - connect CodeFox to the AI service
 
-![[_media/Снимок экрана 2026-03-21 в 09.21.38.png]]
+![alt](https://github.com/codefox-lab/CodeFox-CLI/blob/main/assets/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-03-21%20%D0%B2%2009.21.38.png?raw=true)
 
 ---
 
