@@ -71,9 +71,9 @@ Go to:
 
 Click **Add new token**.
 
-![[Снимок экрана 2026-03-21 в 09.08.23.png]]
+![[assets/Снимок экрана 2026-03-21 в 09.08.23.png]]
 
-![[Снимок экрана 2026-03-21 в 09.10.30.png]]
+![[assets/Снимок экрана 2026-03-21 в 09.10.30.png]]
 
 Fill in the following:
 
@@ -99,9 +99,9 @@ Go to:
 **Settings → CI/CD → Variables**
 
 Click **Add variable**.
-![[Снимок экрана 2026-03-21 в 09.16.17.png]]
+![[assets/Снимок экрана 2026-03-21 в 09.16.17.png]]
 
-![[Снимок экрана 2026-03-21 в 09.18.00.png]]
+![[assets/Снимок экрана 2026-03-21 в 09.18.00.png]]
 
 Add the following variables:
 - **`GITLAB_TOKEN`**  
@@ -113,7 +113,7 @@ These variables are used to:
 - authenticate with GitLab
 - connect CodeFox to the AI service
 
-![[Снимок экрана 2026-03-21 в 09.21.38.png]]
+![[assets/Снимок экрана 2026-03-21 в 09.21.38.png]]
 
 ---
 
